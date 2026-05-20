@@ -1,0 +1,4 @@
+shared_source_id,label,url,doi_or_handle,used_by,notes
+usyd-historical-sydney-gtfs,Sydney historical GTFS public archive,https://hdl.handle.net/2123/34748,hdl:2123/34748,paper-2022-03;paper-2023-13;paper-2024-07;paper-2024-11;paper-2024-12,Canonical public pointer. Do not duplicate the baseline historical GTFS in each paper package.
+usyd-historical-sydney-gtfs,Sydney historical GTFS DOI,https://doi.org/10.25910/07z3-bn41,10.25910/07z3-bn41,paper-2022-03;paper-2023-13;paper-2024-07;paper-2024-11;paper-2024-12,DOI form of the public archive pointer.
+usyd-historical-sydney-gtfs,USyd repository landing page,https://ses.library.usyd.edu.au/handle/2123/34748,hdl:2123/34748,paper-2022-03;paper-2023-13;paper-2024-07;paper-2024-11;paper-2024-12,Repository landing page; useful when library metadata is needed.
